@@ -1,0 +1,118 @@
+.qrc-ref-q {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+.qrc-block {
+  margin-top: 12px;
+  padding: 16px;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.qrc-block.error {
+  border-color: var(--danger);
+}
+
+.qrc-summary {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--text);
+  margin-bottom: 14px;
+}
+
+.qrc-summary-icon { color: var(--accent); flex-shrink: 0; }
+
+.qrc-err { color: var(--danger); }
+
+.qrc-chart-wrap {
+  margin-bottom: 14px;
+}
+
+.qrc-chart-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.qrc-table-wrap {
+  overflow-x: auto;
+  margin-bottom: 8px;
+}
+
+.qrc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+  font-family: var(--mono);
+}
+
+.qrc-table th,
+.qrc-table td {
+  padding: 8px 10px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+
+.qrc-table th {
+  color: var(--text-muted);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.qrc-null { color: var(--text-dim); font-style: italic; }
+
+.qrc-expand {
+  background: transparent;
+  border: none;
+  color: var(--accent2);
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+.qrc-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.qrc-meta {
+  font-size: 11px;
+  color: var(--text-dim);
+}
+
+.qrc-sql-toggle {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 11px;
+}
+
+.qrc-sql-toggle:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.qrc-sql {
+  margin-top: 12px;
+  padding: 12px;
+  background: var(--bg);
+  border-radius: 8px;
+  font-size: 11px;
+  font-family: var(--mono);
+  overflow-x: auto;
+  white-space: pre-wrap;
+  color: var(--text-muted);
+}
